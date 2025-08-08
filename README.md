@@ -1,5 +1,13 @@
 ## Run Locally
 
+DESCRIPTION
+```bash
+The new Product Card Demo component is built. It includes all the requirements in the task. The new component can be also reusable and can replace the existing products
+card component, maintaining te compatibility with the existing Redux card system.
+```
+
+
+
 Clone the project
 
 ```bash
@@ -33,3 +41,6 @@ The server should now be running. You can access the application by opening a we
 ```bash
   http://localhost:3000
 ```
+
+
+
